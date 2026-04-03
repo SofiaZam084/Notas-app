@@ -1,16 +1,40 @@
 # notas_app_v2
 
-A new Flutter project.
+Aplicación de notas desarrollada con Flutter, Node.js y MySQL.
 
-## Getting Started
+## Descripción
 
-This project is a starting point for a Flutter application.
+App móvil y web para crear, editar y eliminar notas personales.
+Incluye autenticación con JWT, modo offline con sincronización automática
+y persistencia local mediante SQLite (móvil) y SharedPreferences (web).
 
-A few resources to get you started if this is your first Flutter project:
+## Requisitos previos
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- [Flutter SDK](https://docs.flutter.dev/get-started/install) 3.6 o superior
+- [Node.js](https://nodejs.org) 18 o superior
+- [XAMPP](https://www.apachefriends.org/) u otro servidor MySQL activo
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Cómo ejecutar el proyecto
+
+### 1. Base de datos
+Importa el archivo `notas_db.sql` en phpMyAdmin como base de datos `notas_db`.
+
+### 2. Backend
+```bash
+cd backend-notas
+npm install
+npm start
+```
+
+## Tecnologías utilizadas
+
+- **Flutter / Dart** — interfaz móvil y web
+- **Node.js + Express** — API REST
+- **MySQL** — base de datos en servidor
+- **SQLite / SharedPreferences** — persistencia local offline
+- **JWT** — autenticación
+
+## Recursos de Flutter
+
+- [Documentación oficial](https://docs.flutter.dev/)
+- [Cookbook: ejemplos útiles](https://docs.flutter.dev/cookbook)
